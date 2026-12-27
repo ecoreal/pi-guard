@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.2 — 2026-12-27
 
 - **README demo.** A recorded terminal session (`docs/demo.gif`) captured against a synthetic fixture.
 - Fixed: `--hook` commands now run through the shell, so `$PIGUARD_*`
