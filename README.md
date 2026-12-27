@@ -37,6 +37,8 @@ Events        : 12 total, latest:
   2026-10-28 04:09:44  RECOVERED:throttled
 ```
 
+<img src="docs/demo.gif" alt="Terminal recording: pi-guard decode explains a Raspberry Pi get_throttled bitmask, including bits that occurred earlier since boot and the bit active now" width="100%">
+
 ## What it watches
 
 - 🌡️ **Temperature** (vcgencmd `measure_temp`) — WARN/CRIT/normal zone events

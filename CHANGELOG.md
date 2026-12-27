@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **README demo.** A recorded terminal session (`docs/demo.gif`) captured against a synthetic fixture.
 - Fixed: `--hook` commands now run through the shell, so `$PIGUARD_*`
   variables actually expand and shell syntax (quoting, `>>`, pipes) works
   as written. Before, the README example silently sent the literal
